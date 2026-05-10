@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;   
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    width: 100%;
+}
+nav{
+    padding: 0px 60px 0px 90px;
+     align-items: center;
+    justify-content: space-between;
+    display: flex;
+    height: 10%;
+   
+}
+
+nav .left{
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+nav .left img{
+    margin-right: 15px;
+}
+
+nav{
+    font-size: 14px;
+}
+
+nav .right{
+    align-items: center;
+    display: flex;
+   margin-left: 250x;
+    gap: 19px;
+}
+
+.ri-shopping-cart-line{
+font-size: 13px;
+}
+
+.profile{
+    height: 20px;
+    width: 20px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    border-radius: 50%;
+  background-size: cover;
+}
+
+section{
+width: 95%;
+    align-self: center;
+    position: relative;
+}
+
+section img{
+    width: 100%;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    top: 23%;
+    left: 10%;
+}
+
+.content h1{
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.content p{
+    line-height: 25px;
+    
+}
+
+.content button{
+    border-radius: 3px;
+    border: none;
+    padding: 10px;
+    color: white;
+    background-color: rgb(0, 103, 184);
+    width: fit-content;
+}
+
+.container3{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.container3 .box img{
+    width: 35px;
+}
+
+.container3 p{
+    color: rgb(0, 103, 184);
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.container3 .box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.container4{
+     padding: 0px 60px 0px 90px;
+    display: flex;
+    align-items: center;
+    
+    gap: 40px;
+height: 65%;
+width: 100%;
+}
+
+.container4 .box{
+    height: 90%;
+    width: 23%;
+    box-shadow: 0 10px 17px rgba(0, 0, 0, 0.232);
+    background-size: cover;
+}
+
+.container4 .box img{
+    width: 100%;
+}
+
+.text .textinside h1{
+    font-size: 30px;
+    font-weight: 550;
+  gap: 10px;
+}
+
+.container4 .box .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+height: 60%;
+   padding: 20px;
+}
+
+.container4 .box .text .textinside{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.text .textinside p{
+    line-height: 20px;
+    gap: 15px;
+}
+.text button{
+    font-size: 16px;
+    width: fit-content;
+   padding: 10px 15px;
+    background-color: rgb(0, 103, 184);
+    color: white;
+    border: none;
+border-radius: 2px;
+}

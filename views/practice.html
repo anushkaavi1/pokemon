@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice form tags</title>
+  </head>
+  <body>
+    <h1 contenteditable="true">Form tags</h1>
+    <h2 draggable="true">can move the text</h2>
+    <br />
+    <form>
+      <fieldset>
+        <legend>Personal details</legend>
+        <label for="name">Name:</label><br />
+        <input id="name" type="text" placeholder="enter your name" />
+        <br /><br />
+        <label for="email">Email:</label><br />
+        <input id="email" type="text" placeholder="enter your Email" />
+        <br /><br />
+
+        <label for="contact">Ph. no.:</label><br />
+        <input id="contact" type="text" placeholder="enter your number" />
+      </fieldset>
+      <br /><br />
+
+      <fieldset>
+        <legend>Address details</legend>
+        <label for="address">Address:</label>
+        <textarea id="address" rows="3" placeholder="Enter here"></textarea
+        ><br /><br />
+        <label for="city">City</label>
+        <select id="city">
+          <option>Bhopal</option>
+          <option>Indore</option>
+          <option>Jabalpur</option></select
+        ><br /><br />
+        <label for="state">State</label>
+        <select id="state">
+          <option>MP</option>
+          <option>Up</option>
+          <option>Gujrat</option>
+        </select>
+      </fieldset>
+      <br /><br />
+
+      <label for="courses">Select courses:</label>
+      <select id="courses">
+        <optgroup label="Frontend">
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JS</option>
+        </optgroup>
+        <optgroup label="Backend">
+          <option>NodeJS</option>
+          <option>Express</option>
+          <option>MongoDB</option>
+        </optgroup></select
+      ><br /><br />
+
+      <label for="reviews">Reviews:</label><br />
+      <textarea id="reviews" rows="3"></textarea>
+    </form>
+    <br /><br />
+
+    <details>
+      <summary>FAQs</summary>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio
+        similique laboriosam, adipisci tenetur explicabo culpa eveniet neque
+        beatae aut? Nobis facere perferendis laboriosam nesciunt voluptate
+        quisquam, beatae incidunt sapiente possimus?
+      </p>
+    </details>
+    <br />
+
+    <button>Submit form</button>
+  </body>
+</html>

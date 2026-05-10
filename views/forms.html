@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <h1>Forms:-</h1>
+    <b>
+      <ul>
+        <li>user input</li>
+      </ul>
+    </b>
+    <form>
+      <fieldset>
+        <legend><b>personal details</b></legend>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="enter the name" /><br />
+        <br />
+        <label for="email">email</label>
+        <input
+          id="email"
+          type="text"
+          placeholder="enter the email"
+        /><br /><br />
+        <label for="contact">Contact</label>
+        <input
+          id="contact"
+          type="text"
+          placeholder="enter the number"
+        /><br /><br />
+      </fieldset>
+      <br />
+
+      <b>
+        <ul>
+          <li>select tag</li>
+        </ul>
+      </b>
+      <p>iske andar <b>option tag</b> use krte for drop down</p>
+      <label for="Language">select course</label>
+      <select name="" id="Language">
+        <option value="" disabled selected hidden>-- Select Language --</option>
+
+        <optgroup label="frontend">
+          <option value="html">html</option>
+          <option value="css">css</option>
+          <option value="js">js</option>
+        </optgroup>
+
+        <optgroup label="backend">
+          <option value="nodejs">html</option>
+          <option value="express">css</option>
+          <option value="mongodb">js</option>
+        </optgroup>
+      </select>
+      <br />
+      <br />
+      <label for="reviews">Reviews</label>
+      <textarea id="reviews" rows="4"></textarea> <br /><br/>
+
+      <button>submit form</button>
+    </form>
+  </body>
+</html>

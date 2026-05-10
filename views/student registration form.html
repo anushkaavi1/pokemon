@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="shortcut icon" href="https://www.vecteezy.com/vector-art/48233386-cute-cartoon-penguin-illustration-with-happy-and-cheerful-expression" type="image/x-icon">
+  </head>
+  <body>
+    <h1 contenteditable="true">Student registration form</h1>
+    <h2 draggable="true">movable text</h2>
+    <form>
+      <fieldset>
+        <legend>Personal information</legend>
+
+        <label for="name">Name</label><br />
+        <input id="name" type="text" placeholder="enter text" /><br />
+        <br />
+
+        <label for="email">Email</label><br />
+        <input id="email" type="text" placeholder="enter email" /><br />
+        <br />
+
+        <label for="number">contact info</label><br />
+        <input id="number" type="text" placeholder="enter number" /><br />
+        <br />
+      </fieldset>
+      <br />
+      <br />
+      <fieldset>
+        <legend>Address Details</legend>
+        <label for="addressline1">Address</label>
+        <textarea id="addressline1" rows="3"></textarea><br /><br />
+
+        <label for="city">City</label>
+        <select id="city">
+          <option>Bhopal</option>
+          <option>Indore</option>
+          <option>Ujjain</option></select
+        ><br /><br />
+        <label for="country">Country</label>
+        <select id="country">
+          <option>india</option>
+          <option>america</option>
+          <option>bankok</option>
+        </select>
+      </fieldset>
+      <br />
+      <br />
+      <label for="courses">select course</label><br />
+      <select id="courses">
+        <optgroup label="frontend">
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>Js</option>
+        </optgroup>
+        <optgroup label="backend">
+          <option>Node JS</option>
+          <option>Express</option>
+          <option>MongoDB</option>
+        </optgroup>
+      </select>
+      <br />
+      <br />
+      <details>
+        <summary>FAQs</summary>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi
+          sequi harum accusamus, dicta, iusto, velit neque recusandae minima
+          accusantium blanditiis maxime esse in beatae! Odio nostrum earum sint
+          esse asperiores!
+        </p>
+      </details>
+      <br />
+
+      <button>submit form</button>
+    </form>
+  </body>
+</html>
